@@ -3,6 +3,10 @@
 > **A cryptographic intent-based authentication library for Node.js and Express**  
 > **No JWTs. No bearer tokens. No replay attacks.**
 
+### Important
+
+** This is built around hardcoded .json file, which was totally intentional for this version. TBA version updates the configuration to use of .env files for global accessibility on production. Keep posted as the update is coming soon.**
+
 ---
 
 ## Installation
